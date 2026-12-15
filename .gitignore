@@ -1,0 +1,10 @@
+Debug/
+tmp/
+*.out
+*.obj
+*.o
+*.map
+*.log
+*.tmp
+*.bin
+*.hex
